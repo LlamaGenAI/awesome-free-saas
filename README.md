@@ -217,6 +217,7 @@ an awesome list of free SaaS (software as a service) for you.
 ## Draw
 
 - [processon](https://www.processon.com/) - Free online drawing, real-time collaboration
+- [Play Color by Number](https://playcolorbynumber.com/) - Free client-side dual-engine (pixel & smooth vector SVG) color-by-number studio with 66 palettes, custom photo converter, and printable PDF worksheets (zero upload, no signup)
 
 ## OA
 
