@@ -156,6 +156,7 @@ an awesome list of free SaaS (software as a service) for you.
 - [ones](https://ones.ai/) - R&D management tool integrating agile development and DevOps
 - [tower](https://tower.im/) - Team collaboration tool
 - [Notion](https://www.notion.so/product) - One tool for your whole team. Write, plan, and get organized.
+- [Meeting Ringer](https://meetingringer.com) - Cross-platform desktop app (macOS, Windows, Linux) that rings like a phone call before Google Meet, Zoom, and Teams meetings so you never miss a call. Free forever for personal emails ($1/month for work domains).
 
 ## Marketing
 
