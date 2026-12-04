@@ -265,7 +265,6 @@ an awesome list of free SaaS (software as a service) for you.
 - [Ugosign](https://ugosign.com) - Seal your deals faster and more securely with Ugosign — your ultimate online e-signature solution for a seamless, paperless future.
 
 ## Integration Payment
-
 - [Ping++](https://www.pingxx.com/) - Aggregation Payment Cloud SDK allows you to easily add payment functions in apps and websites.
 
 
@@ -287,6 +286,7 @@ an awesome list of free SaaS (software as a service) for you.
 - [AreYouFree](https://areyoufree.uk/) - Free group scheduling polls and booking pages, no sign-up required
 - [When2meet](https://www.when2meet.com/) - Free drag-to-select availability grid for finding group meeting times
 - [Rallly](https://rallly.co/) - Open-source scheduling tool for finding the best date for group meetings
+- [PastorAgenda](https://pastoragenda.com) - Privacy-first online scheduling and calendar management built for pastors, ministry leaders, and churches, with a free forever tier for custom public booking pages and unlimited appointments
 
 # License
 
