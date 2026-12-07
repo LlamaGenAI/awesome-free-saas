@@ -94,6 +94,7 @@ an awesome list of free SaaS (software as a service) for you.
 - [proto](https://proto.io/) - Create fully-interactive high-fidelity prototypes that look and work exactly like your app should.
 - [CoDesign](https://codesign.qq.com/) - Tencent CoDesign, a one-stop design collaboration platform
 - [Mockplus](https://www.mockplus.cn/) - Whole process design, prototype design
+- [Bar Chart Maker](https://barchartmaker.org/) - Free browser-based bar chart maker: paste or import spreadsheet data, pick from 14 chart types, and download a PNG or SVG without a watermark. No account required and nothing is uploaded.
 -
 
 ## CRM
