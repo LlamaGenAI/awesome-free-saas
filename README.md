@@ -40,7 +40,7 @@ an awesome list of free SaaS (software as a service) for you.
   - [Automation](#automation)
   - [Scheduling](#scheduling)
   - [License](#license)
-  
+
 ## AI
 - [ChatGPT](https://chat.openai.com/) - ChatGPT is a free-to-use AI system
 - [LlamaGen.Ai](https://llamagen.ai/) - LlamaGen.Ai is an ultimate AI-Driven ACG Tool, Create Anime Art Online for Free and Collaborate in a Global Anime Art Community.
@@ -52,15 +52,15 @@ an awesome list of free SaaS (software as a service) for you.
 - [VisaCanvas](https://visacanvas.com/) - Free AI-powered EB1A/NIW immigration eligibility assessment with 10-criteria analysis
 - [Notah.ai](https://notah.ai) - AI-powered meeting notes, transcription, and action items, an AI Executive Assistant.
 - [Puppyone](https://www.puppyone.ai) - Free cloud file system built for AI agents. Native MCP, file-level security, version history, 15+ OAuth connectors (Notion/GitHub/Drive/Linear). No credit card required. Open source (Apache 2.0) with Docker self-host option.
+- [FrameSprite](https://www.framesprite.com/) - AI 2D game sprite animation & sprite sheet generator (30 free AI credits) with permanently free, no-login browser Sprite Sheet slicer/packer & Tilemap editor tools.
 
-
-## Prompt 
+## Prompt
 - [FlowGPT](https://flowgpt.com/) - FlowGPT is empowering every prompter to learn and build their own AI and showcase them to the world
 
-## Canvas 
+## Canvas
 - [Llama Canvas](https://llamagen.ai/features/llama-canvas) - LLAMA CANVAS AI Next-generation AI Story Generator & AI Story Writer turns your text into visuals so sharing your ideas is quick and effective
 - [OpenAI Canvas](https://openai.com/index/introducing-canvas/) - A new way of working with ChatGPT to write and code
-  
+
 
 ## Docs
 - [Llama Canvas](https://llamagen.ai/features/llama-canvas) - LLAMA CANVAS AI Next-generation AI Story Generator & AI Story Writer turns your text into visuals so sharing your ideas is quick and effective
@@ -124,7 +124,7 @@ an awesome list of free SaaS (software as a service) for you.
 - [ucloud](http://ucloud.cn/) - UCloud is a well-known neutral cloud computing service provider in China, focusing on providing reliable enterprise-level cloud services
 
 ## Data Analysis
-- [Open Deep Research](https://github.com/PuppyAgent/OpenDeepResearch) - Open Source Deep Research & Wide Research 
+- [Open Deep Research](https://github.com/PuppyAgent/OpenDeepResearch) - Open Source Deep Research & Wide Research
 - [Sensors Data](https://www.sensorsdata.cn/) - Big Data Analysis and Marketing Technology Service Provider
 - [Baremetrics](https://baremetrics.com/) - Metrics, dunning, and engagement tools for SaaS & subscription businesses.
 - [GrowingIO](https://www.growingio.com/) - One-stop digital growth overall solution provider. Provide customer data platform (CDP), advertising analysis, product analysis, intelligent operation and other products and consulting services for product, operation, market, data teams and managers.
@@ -137,7 +137,7 @@ an awesome list of free SaaS (software as a service) for you.
 -  [launchdarkly](https://launchdarkly.com/) - One platform for developers to ship with confidence—combining feature flags, observability, experimentation, analytics, and AI engineering to de-risk every release and reduce outages.
 -  [Featbit) - A fast, scalable, and popular feature flag management service built with .NET. It's designed to facilitate risk mitigation and foster business growth.
 - [Posthog](https://posthog.com/feature-flags) - Safely roll out features to specific users or groups
- 
+
 
 ## Project & Team Management
 
@@ -169,7 +169,7 @@ an awesome list of free SaaS (software as a service) for you.
 - [Ekuaibao](https://www.ekuaibao.com/) - Agile enterprise reimbursement cost control and aggregate consumption platform
 - [Fenbeitong](https://www.fenbeitong.com/) - Enterprise Payment - Reimbursement Management Software - Travel Expense Reimbursement System
 - [InvoiceFlow](https://www.invoiceflow.cc/) - Simple invoicing and billing SaaS with a free forever plan (no credit card), suitable for freelancers and small teams.
-- 
+-
 ## Low & No Code Platform
 
 - [Airtable](https://airtable.com/) - Low-code platform for building collaborative apps. Customize your workflow, collaborate, and achieve ambitious outcomes.
