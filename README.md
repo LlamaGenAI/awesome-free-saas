@@ -159,6 +159,7 @@ an awesome list of free SaaS (software as a service) for you.
 
 ## Marketing
 
+- [FairValid](https://fairvalid.com/) - Verify emails or CSV lists and retain original columns; 300 shared free monthly credits, with an account required and paid usage available.
 - [Magnetic Engine](https://e.kuaishou.com/) - Kuaishou marketing platform, making brands more attractive
 - [SocialBu](https://socialbu.com/) - AI-powered social media management platform for scheduling, publishing, monitoring, and automating across multiple platforms
 - [Weimob](http://www.weimob.com/) - Smart business service provider
