@@ -236,6 +236,7 @@ an awesome list of free SaaS (software as a service) for you.
 - [PageShot](https://pageshot.site) - Free screenshot and webpage capture API powered by Playwright
 - [PDFSpark](https://pdfspark.dev) - Free HTML/URL to PDF conversion API built with Playwright
 - [QRMint](https://qrmint.dev) - Free styled QR code generator and API with customizable colors and logos
+- [IP Purity Check](https://tomai.uk/en/tools/ip-purity) - Free IP purity score with proxy, VPN, Tor and datacenter detection from multiple data sources, no signup.
 
 ## Form
 
