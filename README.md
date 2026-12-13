@@ -42,6 +42,7 @@ an awesome list of free SaaS (software as a service) for you.
   - [License](#license)
   
 ## AI
+- [Whisper Web](https://whisperweb.app/) - Free privacy-first browser-based Whisper speech recognition transcribing audio and video locally with no server uploads across 99+ languages.
 - [ChatGPT](https://chat.openai.com/) - ChatGPT is a free-to-use AI system
 - [LlamaGen.Ai](https://llamagen.ai/) - LlamaGen.Ai is an ultimate AI-Driven ACG Tool, Create Anime Art Online for Free and Collaborate in a Global Anime Art Community.
 - [midjourney](https://midjourney.com/) - where thousands collaborate to create new worlds, fantastic characters, and unique imagery from short text descriptions
