@@ -236,6 +236,7 @@ an awesome list of free SaaS (software as a service) for you.
 - [PageShot](https://pageshot.site) - Free screenshot and webpage capture API powered by Playwright
 - [PDFSpark](https://pdfspark.dev) - Free HTML/URL to PDF conversion API built with Playwright
 - [QRMint](https://qrmint.dev) - Free styled QR code generator and API with customizable colors and logos
+- [TrustComponent VAT Checker](https://www.trustcomponent.com/en/products/vat-checker/pricing) - Validate VAT IDs against official registries. Free plan includes 100 checks per month.
 
 ## Form
 
