@@ -70,6 +70,7 @@ an awesome list of free SaaS (software as a service) for you.
 - [AFFiNE](http://affine.pro/) -AFFiNE is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.
 - [Craft](https://www.craft.do/) - Built for digital devices from the ground-up, Craft brings back the joy to writing.
 - [DrawOnPDF](https://www.goodannotations.com/tools/draw-on-pdf) - Draw on PDF documents online with the best free PDF editor.
+- [ArtifactSend](https://artifactsend.com/) - Free DocSend alternative: share PDF, Word, PowerPoint and HTML files as tracked links and see who read which page, plus free data rooms with NDA and watermark.
 - [Qingque Documentation](http://docs.qingque.cn/) - Enterprise-level intelligent online collaboration documents
 - [MySlide](https://myslide.cn/) - A PPT sharing website similar to SlideShare and SpeakerDeck.
 - [Tencent Documentation](https://docs.qq.com/) - Tencent Official Documentation
