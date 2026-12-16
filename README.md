@@ -82,6 +82,7 @@ an awesome list of free SaaS (software as a service) for you.
 - [Evernote](https://yinxiang.com/) - Make life more orderly, work more efficient, and collaborate more conveniently
 - [evernote](evernote.com/) - a powerful tool that can help executives, entrepreneurs and creative people capture and arrange their ideas.
 - [Dataku](https://dataku.ai) - Transform Unstructured doc To Structured Data.
+- [CECO PDF](https://cecopdf.com/) - Fix a wrong word in a PDF or a scanned page in the document's own font, with a before-and-after check that nothing else on the page changed. Merge, split, compress, convert and OCR are free.
 
 ## Design
 
