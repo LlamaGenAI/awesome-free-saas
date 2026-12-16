@@ -52,6 +52,7 @@ an awesome list of free SaaS (software as a service) for you.
 - [VisaCanvas](https://visacanvas.com/) - Free AI-powered EB1A/NIW immigration eligibility assessment with 10-criteria analysis
 - [Notah.ai](https://notah.ai) - AI-powered meeting notes, transcription, and action items, an AI Executive Assistant.
 - [Puppyone](https://www.puppyone.ai) - Free cloud file system built for AI agents. Native MCP, file-level security, version history, 15+ OAuth connectors (Notion/GitHub/Drive/Linear). No credit card required. Open source (Apache 2.0) with Docker self-host option.
+- [Images Upscale](https://www.images-upscale.com/en/increase-image-dpi) - Free browser-based lossless 300/600 DPI converter and 2x/4x AI image upscaler preserving 32-bit PNG transparency with batch ZIP export and daily no-signup free credits.
 
 
 ## Prompt 
