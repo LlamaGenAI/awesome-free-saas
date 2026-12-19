@@ -169,7 +169,9 @@ an awesome list of free SaaS (software as a service) for you.
 - [Ekuaibao](https://www.ekuaibao.com/) - Agile enterprise reimbursement cost control and aggregate consumption platform
 - [Fenbeitong](https://www.fenbeitong.com/) - Enterprise Payment - Reimbursement Management Software - Travel Expense Reimbursement System
 - [InvoiceFlow](https://www.invoiceflow.cc/) - Simple invoicing and billing SaaS with a free forever plan (no credit card), suitable for freelancers and small teams.
-- 
+-
+- [LLCformation.cc](https://llcformation.cc/?utm_source=github&utm_medium=awesome_free_saas&utm_campaign=jan1-2027) - Free, zero-signup 50-state US LLC & C-corp cost calculator, Jan 1 delayed effective date tracker, CC BY 4.0 open fee API (`/api/v1/llc-fees`), and 1-line embeddable widget for founders and small businesses.
+
 ## Low & No Code Platform
 
 - [Airtable](https://airtable.com/) - Low-code platform for building collaborative apps. Customize your workflow, collaborate, and achieve ambitious outcomes.
