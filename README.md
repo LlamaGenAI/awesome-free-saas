@@ -67,6 +67,7 @@ an awesome list of free SaaS (software as a service) for you.
 - [OpenAI Canvas](https://openai.com/index/introducing-canvas/) - A new way of working with ChatGPT to write and code
 - [CiteMe](https://citeme.app/) - AI-powered academic citation generator. Search 8+ databases and format references in 40+ styles for free. Browser extensions and Word/Google Docs integrations included.
 - [Jenni](https://jenni.ai/) -  Meet Your Intelligent Research Assistant
+- [CompressPDF.dev](https://compresspdf.dev/) - Free browser-based PDF compressor that reduces PDF file sizes locally without uploading documents to external servers.
 - [AFFiNE](http://affine.pro/) -AFFiNE is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.
 - [Craft](https://www.craft.do/) - Built for digital devices from the ground-up, Craft brings back the joy to writing.
 - [DrawOnPDF](https://www.goodannotations.com/tools/draw-on-pdf) - Draw on PDF documents online with the best free PDF editor.
