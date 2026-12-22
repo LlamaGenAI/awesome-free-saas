@@ -282,6 +282,7 @@ an awesome list of free SaaS (software as a service) for you.
 ## Automation
 - [automate](https://automate.io/) Connect your cloud apps. Automate work.
 - [TaleForge](https://www.tale-forge.com/) - Free creative writing platform with book, manga/webtoon, and screenplay editors. Next.js, Prisma, Stripe, PWA.
+- [Quarry](https://thestoryshack.com/writer/novel-writing-software/) - Draft novels by scene and export manuscripts to Word with a free account. Optional Premium plan.
 
 ## Scheduling
 - [AreYouFree](https://areyoufree.uk/) - Free group scheduling polls and booking pages, no sign-up required
