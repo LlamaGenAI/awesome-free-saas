@@ -230,6 +230,7 @@ an awesome list of free SaaS (software as a service) for you.
 ## Developer Service
 - [FreeKit](https://freekit.dev) - Free instant HTML hosting API with Azure Blob Storage, no API key required
 - [Faktuj](https://faktuj.pl) - Free Polish VAT invoice generator with PDF export
+- [InvoiceMint](https://invoicemint-7d4.pages.dev/) - Privacy-first, zero-signup freelance invoice and quote generator with instant vector PDF and payment QR code export.
 - [LinkMeta](https://linkmeta.dev) - Free URL metadata extraction API for titles, descriptions, and Open Graph tags
 - [LinkShrink](https://linkshrink.dev) - Free privacy-first URL shortener API, no tracking or API keys
 - [OGForge](https://ogforge.dev) - Free Open Graph image generator API for social media previews
