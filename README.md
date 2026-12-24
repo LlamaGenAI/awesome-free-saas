@@ -217,6 +217,7 @@ an awesome list of free SaaS (software as a service) for you.
 ## Draw
 
 - [processon](https://www.processon.com/) - Free online drawing, real-time collaboration
+- [FlowMint](https://flowmint-6gh.pages.dev/) - Client-side text-to-diagram and visual card studio for flowcharts, sequence diagrams, and system architectures with instant SVG/PNG export and BYOK AI.
 
 ## OA
 
