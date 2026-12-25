@@ -52,6 +52,7 @@ an awesome list of free SaaS (software as a service) for you.
 - [VisaCanvas](https://visacanvas.com/) - Free AI-powered EB1A/NIW immigration eligibility assessment with 10-criteria analysis
 - [Notah.ai](https://notah.ai) - AI-powered meeting notes, transcription, and action items, an AI Executive Assistant.
 - [Puppyone](https://www.puppyone.ai) - Free cloud file system built for AI agents. Native MCP, file-level security, version history, 15+ OAuth connectors (Notion/GitHub/Drive/Linear). No credit card required. Open source (Apache 2.0) with Docker self-host option.
+- [AIVD AI Video Pricing Benchmark](https://aivd.ai/ai-video-pricing) - Free live per-second cost calculator and open CSV dataset comparing 37+ AI video models (Seedance 2.6, Veo 3.1, Kling, Wan 3.0, Hailuo), paired with pay-per-clip video generation.
 
 
 ## Prompt 
