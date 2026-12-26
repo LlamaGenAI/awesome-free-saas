@@ -141,6 +141,7 @@ an awesome list of free SaaS (software as a service) for you.
 
 ## Project & Team Management
 
+- [Alook](https://alook.ai) - Open-source (Apache-2.0) multiplayer team and community chat workspace across desktop, web, and mobile ($0 per human seat forever) with optional local Claude Code, Codex, and OpenCode agent collaboration.
 - [AFFiNE](http://affine.pro/) -AFFiNE is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.
 - [HeyRobyn](https://heyrobyn.ai/) - Native Mac unified inbox for email, Slack, and GitHub. Privacy-first, on-device, SwiftUI app.
 - [monday](https://monday.com/) - Work the way that works for you
