@@ -101,6 +101,7 @@ an awesome list of free SaaS (software as a service) for you.
 - [Fanxiang Sales](http://fxiaoke.com/) - CRM SaaS, Connected CRM Quality Service Provider
 - [Sales Easy](https://www.xiaoshouyi.com/) - CRM SaaS
 - [zoho](https://www.zoho.com/one/) - Unique and powerful suite of software to run your entire business
+- [Leadsets](https://www.leadsets.ai/) - B2B contact data API and remote MCP server for AI agents (free tier: 1,000 free enrichments plus 100 free search records, no card)
 
 
 ## HR
