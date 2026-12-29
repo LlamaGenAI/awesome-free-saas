@@ -226,6 +226,7 @@ an awesome list of free SaaS (software as a service) for you.
 - [Feishu](https://feishu.cn/) - In Feishu, enjoy high efficiency
 - [HeyRobyn](https://heyrobyn.ai) - Native Mac unified inbox for email, Slack, and GitHub in one window
 - [Mingdao](https://www.mingdao.com/) - APass platform, 0 code
+- [Coupang Reconciler](https://coupang.metamirror.club/?utm_source=github&utm_medium=directory&utm_campaign=llamagenai_freesaas_20261229) - Local-first Chrome extension for Coupang Wing sellers with a permanent free local tier to parse settlement CSVs, reconcile HomeTax VAT totals, and export accountant-ready workbooks with zero cloud uploads ([Chrome Web Store v1.3.2](https://chromewebstore.google.com/detail/ogakjogenpophdfifgppijpebigeoinb?utm_source=github&utm_medium=directory&utm_campaign=llamagenai_freesaas_20261229) | [Release v1.3.2](https://github.com/ldc861117/coupang-reconciler-site/releases/tag/v1.3.2)).
 
 ## Developer Service
 - [FreeKit](https://freekit.dev) - Free instant HTML hosting API with Azure Blob Storage, no API key required
