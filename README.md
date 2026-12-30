@@ -228,6 +228,7 @@ an awesome list of free SaaS (software as a service) for you.
 - [Mingdao](https://www.mingdao.com/) - APass platform, 0 code
 
 ## Developer Service
+- [ACRDraft](https://acrdraft.crisplo.com) - Free local-first WCAG 2.1 Level A/AA browser extension (Chrome & Edge) and 50-criterion ACR workbench with zero DOM uploads
 - [FreeKit](https://freekit.dev) - Free instant HTML hosting API with Azure Blob Storage, no API key required
 - [Faktuj](https://faktuj.pl) - Free Polish VAT invoice generator with PDF export
 - [LinkMeta](https://linkmeta.dev) - Free URL metadata extraction API for titles, descriptions, and Open Graph tags
