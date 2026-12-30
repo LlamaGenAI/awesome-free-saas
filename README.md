@@ -169,6 +169,7 @@ an awesome list of free SaaS (software as a service) for you.
 - [Ekuaibao](https://www.ekuaibao.com/) - Agile enterprise reimbursement cost control and aggregate consumption platform
 - [Fenbeitong](https://www.fenbeitong.com/) - Enterprise Payment - Reimbursement Management Software - Travel Expense Reimbursement System
 - [InvoiceFlow](https://www.invoiceflow.cc/) - Simple invoicing and billing SaaS with a free forever plan (no credit card), suitable for freelancers and small teams.
+- [Crisplo US Tariff Auditor](https://crisplo.com/free-us-tariff-audit) - Free 100% browser-local US carrier duty/tax invoice auditor (DHL, FedEx, UPS, Shopify CSV) that separates statutory customs duty from carrier brokerage fees with zero file uploads.
 - 
 ## Low & No Code Platform
 
