@@ -158,6 +158,7 @@ an awesome list of free SaaS (software as a service) for you.
 - [Notion](https://www.notion.so/product) - One tool for your whole team. Write, plan, and get organized.
 
 ## Marketing
+- [AdPack](https://adpack.crisplo.com) - Local-first Chrome Side Panel and 7 zero-signup browser tools for Meta Ad Library creative briefs, ad ROI/CPM diagnostics, and 320 DTC hooks.
 
 - [Magnetic Engine](https://e.kuaishou.com/) - Kuaishou marketing platform, making brands more attractive
 - [SocialBu](https://socialbu.com/) - AI-powered social media management platform for scheduling, publishing, monitoring, and automating across multiple platforms
