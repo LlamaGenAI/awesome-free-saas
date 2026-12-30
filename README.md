@@ -267,6 +267,7 @@ an awesome list of free SaaS (software as a service) for you.
 ## Integration Payment
 
 - [Ping++](https://www.pingxx.com/) - Aggregation Payment Cloud SDK allows you to easily add payment functions in apps and websites.
+- [ChargebackDesk](https://thechargebackdesk.com/builder) - Free Stripe dispute response builder and Visa/Mastercard/Amex/Stripe reason-code reference library to gather evidence from your own records and review responses before the deadline.
 
 
 ## Enterprise cloud disk
