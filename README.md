@@ -162,7 +162,7 @@ an awesome list of free SaaS (software as a service) for you.
 - [Magnetic Engine](https://e.kuaishou.com/) - Kuaishou marketing platform, making brands more attractive
 - [SocialBu](https://socialbu.com/) - AI-powered social media management platform for scheduling, publishing, monitoring, and automating across multiple platforms
 - [Weimob](http://www.weimob.com/) - Smart business service provider
-- [GEOScore](https://geoscoreai.com/) - Free AI search visibility scanner checking 11 GEO signals including robots.txt, llms.txt, structured data, and citation readiness. Includes free AI Robots.txt Generator and AI Crawler Access Checker.
+- [SEOVIXS AI Crawler Checker](https://www.seovixs.com/tools/ai-crawler-checker) - Free check of which search and AI crawlers a site's robots.txt allows, plus sitemap, llms.txt and structured data. No login. A [robots.txt generator](https://www.seovixs.com/tools/robots-txt-ai-generator) is also free.
 
 ## Cost Control Reimbursement
 
