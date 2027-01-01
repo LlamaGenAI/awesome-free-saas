@@ -94,6 +94,7 @@ an awesome list of free SaaS (software as a service) for you.
 - [proto](https://proto.io/) - Create fully-interactive high-fidelity prototypes that look and work exactly like your app should.
 - [CoDesign](https://codesign.qq.com/) - Tencent CoDesign, a one-stop design collaboration platform
 - [Mockplus](https://www.mockplus.cn/) - Whole process design, prototype design
+- [WOBverse](https://wobverse.com/en/) - Free browser photo editor and animator with on-device processing, no account needed, LUT/style grading, cutout, retouch, and GIF or video export.
 -
 
 ## CRM
