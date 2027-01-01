@@ -48,6 +48,7 @@ an awesome list of free SaaS (software as a service) for you.
 - [Woopicx](https://woopicx.com/) - AI-powered image search engine with 100,000+ free icons, illustrations, and 3D assets across 80+ categories.
 - [perplexity](https://www.perplexity.ai/) - Perplexity is your AI-powered Swiss Army Knife for information discovery and curiosity.
 - [openrouter](https://openrouter.ai/) - Free Model and Get API For Unlimited token free
+- - [Jarbird](https://jarbird.com) - OpenRouter-compatible API for Claude and GPT models that routes across independent inference providers at lower token cost (free starter credits, pay-as-you-go capped at OpenRouter list price).
 - [Open Deep Research](https://github.com/PuppyAgent/OpenDeepResearch) - Open Source Deep Research & Wide Research
 - [VisaCanvas](https://visacanvas.com/) - Free AI-powered EB1A/NIW immigration eligibility assessment with 10-criteria analysis
 - [Notah.ai](https://notah.ai) - AI-powered meeting notes, transcription, and action items, an AI Executive Assistant.
