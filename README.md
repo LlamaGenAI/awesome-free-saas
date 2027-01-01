@@ -243,6 +243,7 @@ an awesome list of free SaaS (software as a service) for you.
 - [Mikecrm](http://mikecrm.com/) - "Reach Unreachable", Mikecrm CRM is an online form making tool, and also a powerful customer information processing and relationship management system
 - [HeyForm](https://heyform.net) - Drag and drop online form builder. The free tier lets users create unlimited forms. Users can embed the forms anywhere, including static site generators.
 - [Tapform](https://tapform.com) - Free and unlimited forms for anything.
+- [FormPine](https://formpine.com/) - Draft forms with AI and collect responses and files. The free plan includes five published forms, unlimited responses and 100 MB of storage.
 
 ## Content & Experience
 
