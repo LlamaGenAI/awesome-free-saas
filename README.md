@@ -99,6 +99,7 @@ an awesome list of free SaaS (software as a service) for you.
 ## CRM
 
 - [Fanxiang Sales](http://fxiaoke.com/) - CRM SaaS, Connected CRM Quality Service Provider
+- [WhiteLabelSaaS](https://whitelabelsaas.io) - Free directory comparing 90+ white-label SaaS platforms for agencies with wholesale pricing, 5-point leak audits, and a reseller margin calculator.
 - [Sales Easy](https://www.xiaoshouyi.com/) - CRM SaaS
 - [zoho](https://www.zoho.com/one/) - Unique and powerful suite of software to run your entire business
 
